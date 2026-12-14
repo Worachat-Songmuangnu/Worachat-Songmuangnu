@@ -17,7 +17,7 @@
 I'm a software engineer and AI/ML builder who believes technology should solve real problems, efficiently and with real impact for the people who use it.
 
 - Computer Engineering student at **Prince of Songkla University**, Thailand
-- Top 10 finalist at the **JUMP THAILAND Hackathon** in 2025 (an assistive robotic arm) and 2026 (*Wathasin*, an AI speech coach)
+- **Champion of the JUMP THAILAND Hackathon 2026** (AIS Academy) with *Wathasin*, an AI speech coach, out of 603 teams; Top 10 finalist in 2025 (an assistive robotic arm)
 - Currently building a real-time Thai voice bot and measuring every stage for latency and cost
 - Outside of code, I pick up new tools, start side projects and team up on social-impact ideas
 
